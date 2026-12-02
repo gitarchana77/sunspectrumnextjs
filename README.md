@@ -2,7 +2,7 @@
 
 Website developed for **Sunspectrum Enterprises**, a Karnataka-based engineering company providing solar, water treatment, pumping, electrical, and EPC solutions.
 
-Maintained by [Archana](https://github.com/gitarchana77).
+This project is owned and deployed by [Archana](https://github.com/gitarchana77).
 
 ## Website
 
